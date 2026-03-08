@@ -698,7 +698,7 @@
     <!-- Teacher Dashboard -->
     <div id="teacherDashboard" class="container hidden">
         <div class="user-info">
-            Teacher: <span id="teacherName"> chittibabu </span>
+            Teacher: <span id="teacherName"> Mohan </span>
             <button onclick="logout()" class="secondary" style="padding: 6px 12px; font-size: 0.85em; margin-left: 10px;">Logout</button>
         </div>
         
@@ -738,8 +738,8 @@
             <h3>Teacher Profile</h3>
             <div class="profile-details">
                 <p><strong>Username:</strong> <span id="profileUsername">Teacher</span></p>
-                <p><strong>Display Name:</strong> <span id="profileDisplayName">chittibabu</span></p>
-                <p><strong>Email:</strong> <span id="profileEmail">chittibabu@gmail.com</span></p>
+                <p><strong>Display Name:</strong> <span id="profileDisplayName">Mohan</span></p>
+                <p><strong>Email:</strong> <span id="profileEmail">mohan@gmail.com</span></p>
                 <p><strong>Department:</strong> <span id="profileDepartment">Computer Science</span></p>
             </div>
             
@@ -1017,8 +1017,8 @@
         // Teacher profile data
         let teacherProfile = JSON.parse(localStorage.getItem("teacherProfile")) || {
             username: "Teacher",
-            displayName: "chittibabu",
-            email: "chittibabu@gmail.com",
+            displayName: "Mohan",
+            email: "mohan@gmail.com",
             department: "Computer Science"
         };
 
@@ -1075,9 +1075,9 @@
                 updateTeacherProfileTab();
             } else {
                 document.getElementById("studentDashboard").classList.remove("hidden");
-                document.getElementById("studentName").textContent = username === "student1" ? "Veera" : 
-                                                                     username === "student2" ? "Lohith" : 
-                                                                     username === "student3" ? "Nagaraj" : "Student";
+                document.getElementById("studentName").textContent = username === "student1" ? "Tanujeswari" : 
+                                                                     username === "student2" ? "Aasritha" : 
+                                                                     username === "student3" ? "Yasaswini" : "Student";
                 loadStudentView(username);
             }
         }
